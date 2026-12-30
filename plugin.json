@@ -1,7 +1,7 @@
 {
   "apiVersion": 1,
   "author": "Palash",
-  "help": "Catppuccin colours with the Inter font, including a translucent Glass variant. Colours and font only; no code runs.",
+  "help": "Catppuccin colours with the Inter font. Colours and font only; no code runs. Glass is now its own separate theme add-on.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-catppuccin",
   "hosts": [],
   "id": "org.langplayer.theme.catppuccin",
@@ -10,7 +10,7 @@
   "settings": [
     {
       "default": "mocha",
-      "help": "Mocha, Macchiato, Frappe, Latte, or Glass.",
+      "help": "Mocha, Macchiato, Frappe, or Latte.",
       "key": "variant",
       "label": "Variant",
       "options": [
@@ -29,10 +29,6 @@
         {
           "label": "Latte",
           "value": "latte"
-        },
-        {
-          "label": "Glass",
-          "value": "glass"
         }
       ],
       "type": "choice"
@@ -171,43 +167,10 @@
         "id": "latte",
         "label": "Latte",
         "mode": "light"
-      },
-      {
-        "colors": {
-          "accent": "#9cc0ff",
-          "activeRow": "#9931344d",
-          "amber": "#f9e2af",
-          "bg": "#161622",
-          "border": "#8089b4fa",
-          "cinemaPill": "#c71e1e2e",
-          "cueActive": "#eef0ff",
-          "cueSegment": "#8089b4fa",
-          "cyan": "#a8ecdc",
-          "glass": "#3dcdd6f4",
-          "glassStrong": "#61cdd6f4",
-          "green": "#b8e6a8",
-          "hoverWash": "#3389b4fa",
-          "muted": "#c3c9e6",
-          "overlayMuted": "#dde3f7",
-          "overlayText": "#f4f6ff",
-          "panel": "#801e1e2e",
-          "panel2": "#7331344d",
-          "raised": "#8c45475a",
-          "red": "#ffa4b8",
-          "text": "#eef0ff",
-          "tooltipBg": "#eef0ff",
-          "tooltipText": "#161622",
-          "translation": "#ffc39b",
-          "translationOverlay": "#ffc39b"
-        },
-        "glass": true,
-        "id": "glass",
-        "label": "Glass",
-        "mode": "dark"
       }
     ]
   },
   "type": "theme",
   "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

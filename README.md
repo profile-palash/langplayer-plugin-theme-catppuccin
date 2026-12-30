@@ -2,8 +2,9 @@
 
 Catppuccin colours with the Inter font. Colours and font only; no code runs.
 
-Variants: Mocha, Macchiato, Frappe, Latte, Glass.
-Glass is liquid-glass with a bit more opaque background colour, kept readable. Pick one in LangPlayer under
+Variants: Mocha, Macchiato, Frappe, Latte.
+Glass used to be a variant here; it is now its own separate Glass theme
+add-on, so this theme stays purely Catppuccin. Pick one in LangPlayer under
 **Settings → Look → Theme add-on**, then choose the variant under it
 (or under **Settings → Add-ons → Themes**). Choose **Default** there to
 go back to the built-in look. The change applies at once, with no restart.

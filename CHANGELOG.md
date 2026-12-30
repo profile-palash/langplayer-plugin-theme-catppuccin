@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2026-12-31
+
+- Removed the Glass variant: Glass is now its own separate theme add-on, so Catppuccin keeps only its own colours. If you used Glass, install the Glass theme add-on and pick it in Settings.
+
 ## 1.0.0 - 2026-12-30
 
 - First Catppuccin theme: Mocha, Macchiato, Frappe, Latte variants, Inter font, colours and font only.

@@ -1,0 +1,176 @@
+{
+  "apiVersion": 1,
+  "author": "Palash",
+  "help": "Catppuccin colours with the Inter font. Colours and font only; no code runs.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-catppuccin",
+  "hosts": [],
+  "id": "org.langplayer.theme.catppuccin",
+  "name": "Catppuccin",
+  "permissions": [],
+  "settings": [
+    {
+      "default": "mocha",
+      "help": "Mocha, Macchiato, Frappe, or Latte.",
+      "key": "variant",
+      "label": "Variant",
+      "options": [
+        {
+          "label": "Mocha",
+          "value": "mocha"
+        },
+        {
+          "label": "Macchiato",
+          "value": "macchiato"
+        },
+        {
+          "label": "Frappe",
+          "value": "frappe"
+        },
+        {
+          "label": "Latte",
+          "value": "latte"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "theme": {
+    "font": {
+      "family": "Inter",
+      "file": "fonts/Inter.ttf"
+    },
+    "variants": [
+      {
+        "colors": {
+          "accent": "#89b4fa",
+          "activeRow": "#313244",
+          "amber": "#f9e2af",
+          "bg": "#1e1e2e",
+          "border": "#585b70",
+          "cinemaPill": "#d91e1e2e",
+          "cueActive": "#cdd6f4",
+          "cueSegment": "#806c7086",
+          "cyan": "#94e2d5",
+          "glass": "#14cdd6f4",
+          "glassStrong": "#29cdd6f4",
+          "green": "#a6e3a1",
+          "hoverWash": "#1f89b4fa",
+          "muted": "#a6adc8",
+          "overlayMuted": "#bac2de",
+          "overlayText": "#cdd6f4",
+          "panel": "#181825",
+          "panel2": "#313244",
+          "raised": "#45475a",
+          "red": "#f38ba8",
+          "text": "#cdd6f4",
+          "tooltipBg": "#cdd6f4",
+          "tooltipText": "#1e1e2e",
+          "translation": "#fab387",
+          "translationOverlay": "#fab387"
+        },
+        "id": "mocha",
+        "label": "Mocha",
+        "mode": "dark"
+      },
+      {
+        "colors": {
+          "accent": "#8aadf4",
+          "activeRow": "#363a4f",
+          "amber": "#eed49f",
+          "bg": "#24273a",
+          "border": "#5b6078",
+          "cinemaPill": "#d924273a",
+          "cueActive": "#cad3f5",
+          "cueSegment": "#806e738d",
+          "cyan": "#8bd5ca",
+          "glass": "#14cad3f5",
+          "glassStrong": "#29cad3f5",
+          "green": "#a6da95",
+          "hoverWash": "#1f8aadf4",
+          "muted": "#a5adcb",
+          "overlayMuted": "#b8c0e0",
+          "overlayText": "#cad3f5",
+          "panel": "#1e2030",
+          "panel2": "#363a4f",
+          "raised": "#494d64",
+          "red": "#ed8796",
+          "text": "#cad3f5",
+          "tooltipBg": "#cad3f5",
+          "tooltipText": "#24273a",
+          "translation": "#f5a97f",
+          "translationOverlay": "#f5a97f"
+        },
+        "id": "macchiato",
+        "label": "Macchiato",
+        "mode": "dark"
+      },
+      {
+        "colors": {
+          "accent": "#8caaee",
+          "activeRow": "#414559",
+          "amber": "#e5c890",
+          "bg": "#303446",
+          "border": "#626880",
+          "cinemaPill": "#d9303446",
+          "cueActive": "#c6d0f5",
+          "cueSegment": "#80737994",
+          "cyan": "#81c8be",
+          "glass": "#14c6d0f5",
+          "glassStrong": "#29c6d0f5",
+          "green": "#a6d189",
+          "hoverWash": "#1f8caaee",
+          "muted": "#a5adce",
+          "overlayMuted": "#b5bfe2",
+          "overlayText": "#c6d0f5",
+          "panel": "#292c3c",
+          "panel2": "#414559",
+          "raised": "#51576d",
+          "red": "#e78284",
+          "text": "#c6d0f5",
+          "tooltipBg": "#c6d0f5",
+          "tooltipText": "#303446",
+          "translation": "#ef9f76",
+          "translationOverlay": "#ef9f76"
+        },
+        "id": "frappe",
+        "label": "Frappe",
+        "mode": "dark"
+      },
+      {
+        "colors": {
+          "accent": "#1e66f5",
+          "activeRow": "#ccd0da",
+          "amber": "#b57600",
+          "bg": "#eff1f5",
+          "border": "#acb0be",
+          "cinemaPill": "#d9eff1f5",
+          "cueActive": "#4c4f69",
+          "cueSegment": "#809ca0b0",
+          "cyan": "#179299",
+          "glass": "#144c4f69",
+          "glassStrong": "#294c4f69",
+          "green": "#40a02b",
+          "hoverWash": "#1f1e66f5",
+          "muted": "#6c6f85",
+          "overlayMuted": "#cdd6f4",
+          "overlayText": "#ffffff",
+          "panel": "#e6e9ef",
+          "panel2": "#ccd0da",
+          "raised": "#bcc0cc",
+          "red": "#d20f39",
+          "text": "#4c4f69",
+          "tooltipBg": "#4c4f69",
+          "tooltipText": "#eff1f5",
+          "translation": "#e64553",
+          "translationOverlay": "#e64553"
+        },
+        "id": "latte",
+        "label": "Latte",
+        "mode": "light"
+      }
+    ]
+  },
+  "type": "theme",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json",
+  "version": "1.0.0"
+}

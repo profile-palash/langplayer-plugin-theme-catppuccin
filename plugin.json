@@ -1,7 +1,7 @@
 {
   "apiVersion": 1,
   "author": "Palash",
-  "help": "Catppuccin colours with the Inter font. Colours and font only; no code runs.",
+  "help": "Catppuccin colours with the Inter font, including a translucent Glass variant. Colours and font only; no code runs.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-catppuccin",
   "hosts": [],
   "id": "org.langplayer.theme.catppuccin",
@@ -10,7 +10,7 @@
   "settings": [
     {
       "default": "mocha",
-      "help": "Mocha, Macchiato, Frappe, or Latte.",
+      "help": "Mocha, Macchiato, Frappe, Latte, or Glass.",
       "key": "variant",
       "label": "Variant",
       "options": [
@@ -29,6 +29,10 @@
         {
           "label": "Latte",
           "value": "latte"
+        },
+        {
+          "label": "Glass",
+          "value": "glass"
         }
       ],
       "type": "choice"
@@ -140,18 +144,18 @@
         "colors": {
           "accent": "#1e66f5",
           "activeRow": "#ccd0da",
-          "amber": "#b57600",
+          "amber": "#9a6200",
           "bg": "#eff1f5",
           "border": "#acb0be",
           "cinemaPill": "#d9eff1f5",
           "cueActive": "#4c4f69",
           "cueSegment": "#809ca0b0",
-          "cyan": "#179299",
+          "cyan": "#0f7a80",
           "glass": "#144c4f69",
           "glassStrong": "#294c4f69",
-          "green": "#40a02b",
+          "green": "#2f7d1e",
           "hoverWash": "#1f1e66f5",
-          "muted": "#6c6f85",
+          "muted": "#5c5f77",
           "overlayMuted": "#cdd6f4",
           "overlayText": "#ffffff",
           "panel": "#e6e9ef",
@@ -161,12 +165,45 @@
           "text": "#4c4f69",
           "tooltipBg": "#4c4f69",
           "tooltipText": "#eff1f5",
-          "translation": "#e64553",
+          "translation": "#c01c28",
           "translationOverlay": "#e64553"
         },
         "id": "latte",
         "label": "Latte",
         "mode": "light"
+      },
+      {
+        "colors": {
+          "accent": "#9cc0ff",
+          "activeRow": "#8031344d",
+          "amber": "#f9e2af",
+          "bg": "#161622",
+          "border": "#6689b4fa",
+          "cinemaPill": "#b31e1e2e",
+          "cueActive": "#eef0ff",
+          "cueSegment": "#8089b4fa",
+          "cyan": "#a8ecdc",
+          "glass": "#2ecdd6f4",
+          "glassStrong": "#4dcdd6f4",
+          "green": "#b8e6a8",
+          "hoverWash": "#3389b4fa",
+          "muted": "#c3c9e6",
+          "overlayMuted": "#dde3f7",
+          "overlayText": "#f4f6ff",
+          "panel": "#661e1e2e",
+          "panel2": "#5931344d",
+          "raised": "#7345475a",
+          "red": "#ffa4b8",
+          "text": "#eef0ff",
+          "tooltipBg": "#eef0ff",
+          "tooltipText": "#161622",
+          "translation": "#ffc39b",
+          "translationOverlay": "#ffc39b"
+        },
+        "glass": true,
+        "id": "glass",
+        "label": "Glass",
+        "mode": "dark"
       }
     ]
   },

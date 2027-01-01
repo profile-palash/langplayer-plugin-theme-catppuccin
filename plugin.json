@@ -1,12 +1,26 @@
 {
+  "aliases": [
+    "catppuccin"
+  ],
   "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
   "author": "Palash",
+  "capabilities": [
+    "theme"
+  ],
+  "category": "Themes",
   "help": "Catppuccin colours with the Inter font. Colours and font only; no code runs. Glass is now its own separate theme add-on.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-catppuccin",
   "hosts": [],
   "id": "org.langplayer.theme.catppuccin",
+  "languages": [],
+  "manifestVersion": 2,
   "name": "Catppuccin",
   "permissions": [],
+  "replaces": [],
   "settings": [
     {
       "default": "mocha",
@@ -31,9 +45,12 @@
           "value": "latte"
         }
       ],
+      "role": "theme.variant",
       "type": "choice"
     }
   ],
+  "settingsSchemaVersion": 2,
+  "setup": false,
   "theme": {
     "font": {
       "family": "Inter",
@@ -172,5 +189,5 @@
   },
   "type": "theme",
   "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-catppuccin/main/latest.json",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
